@@ -1,0 +1,9 @@
+.venv/
+.runtime/
+__pycache__/
+backup_sebelum_perbaikan_fraud/
+*.db
+*.db-*
+.env
+.env.*
+.streamlit/secrets.toml
